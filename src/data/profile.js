@@ -34,7 +34,7 @@ export const profile = {
 };
 
 // Update these when your Google Scholar numbers change.
-export const metrics = { citations: 229, hIndex: 7, i10Index: 7 };
+export const metrics = { citations: 233, hIndex: 7, i10Index: 7 };
 
 export const stats = [
   { value: "13", label: "Peer-reviewed publications" },
